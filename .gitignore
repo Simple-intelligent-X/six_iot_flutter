@@ -1,3 +1,39 @@
+# Flutter/Dart/Pub
+.dart_tool/
+/.packages
+/.flutter-plugins
+/.flutter-plugins-dependencies
+pubspec.lock
+
+# Build outputs
+build/
+/.gradle/
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# iOS
+Pods/
+Runner.xcworkspace/
+Runner/GeneratedPluginRegistrant.*
+
+# macOS
+Flutter/ephemeral/
+
+# Android
+/.gradle/
+/.idea/
+local.properties
+
+# Logs
+*.log
+
+# Generated files
+generated_plugin_registrant.dart
 .DS_Store
 .dart_tool/
 
